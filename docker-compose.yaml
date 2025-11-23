@@ -1,0 +1,12 @@
+version: '3'
+
+services:
+  dB:
+    image: mongo:latest
+    restart: always
+    ports:
+      - 27017:27017
+    environment:
+      MONGODB_DATABASE: pokedex-db
+    volumes:
+      - ./mongo:/data/db
