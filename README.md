@@ -10,6 +10,12 @@
 2.  Run `pnpm install` to install the dependencies
 3.  Install nest CLI globally `npm install -g @nestjs/cli`
 4.  Run db `docker-compose up -d`
+5.  Run `pnpm start:dev` to start the development server
+6.  Send to seed the database
+
+```
+GET: http://localhost:3000/api/v2/seed
+```
 
 ## Tech Stack
 
